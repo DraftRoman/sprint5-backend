@@ -1,0 +1,9 @@
+Getting history
+Added to history: 3.0 divide 9.0 = 0.3333333333333333
+Added to history: 3.0 multiply 9.0 = 27.0
+Added to history: 3.0 multiply 9.0 = 27.0
+Added to history: 3.0 divide 9.0 = 0.3333333333333333
+3.0 multiply 9.0 = 27.0
+3.0 divide 9.0 = 0.3333333333333333
+Added to history: 3.0 divide 9.0 = 0.3333333333333333
+Added to history: 3.0 multiply 9.0 = 27.0
